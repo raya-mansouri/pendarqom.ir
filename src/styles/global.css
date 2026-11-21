@@ -1,8 +1,11 @@
 @import "tailwindcss";
 @import "@fontsource-variable/vazirmatn";
+@import "@fontsource/noto-naskh-arabic/400.css";
+@import "@fontsource/noto-naskh-arabic/700.css";
 
 @theme {
   --font-sans: "Vazirmatn Variable", "Segoe UI", Tahoma, system-ui, sans-serif;
+  --font-reading: "Noto Naskh Arabic", "Vazirmatn Variable", Tahoma, serif;
 
   /* Warm clinic-interior palette sampled from the Pendar clinic space itself:
      cream plaster walls, espresso wood furniture, terracotta accents,
@@ -122,26 +125,74 @@ h1, h2, h3, h4 {
   .badge {
     @apply inline-flex items-center gap-1 whitespace-nowrap rounded-full px-3 py-1 text-xs font-semibold;
   }
+  /* Long-form reading: Naskh body, sans headings, justified text. */
   .prose-fa {
-    @apply max-w-[70ch];
+    @apply max-w-[68ch];
+    font-family: var(--font-reading);
+    font-size: 1.125rem;
+    line-height: 1.95;
+  }
+  .prose-fa > p:first-child {
+    font-size: 1.25rem;
+    line-height: 1.85;
+  }
+  .prose-fa p,
+  .prose-fa li {
+    text-align: justify;
+    text-justify: inter-word;
+    text-wrap: pretty;
+    orphans: 2;
+    widows: 2;
+  }
+  .prose-fa p {
+    @apply mb-5;
+  }
+  .prose-fa h2,
+  .prose-fa h3 {
+    @apply font-sans;
+    letter-spacing: 0;
   }
   .prose-fa h2 {
-    @apply mt-10 mb-4 text-2xl;
+    @apply mt-10 mb-4 border-t border-primary-100 pt-6 text-2xl sm:mt-12 sm:pt-8;
+  }
+  .prose-fa h2:first-child {
+    @apply mt-0 border-t-0 pt-0;
   }
   .prose-fa h3 {
     @apply mt-8 mb-3 text-xl;
   }
-  .prose-fa p {
-    @apply mb-4;
+  .prose-fa ul,
+  .prose-fa ol {
+    @apply mb-5 space-y-2 ps-6;
   }
   .prose-fa ul {
-    @apply mb-4 list-disc space-y-2 ps-6;
+    @apply list-disc;
+  }
+  .prose-fa ol {
+    @apply list-decimal;
+  }
+  .prose-fa li::marker {
+    @apply text-primary-500;
   }
   .prose-fa a {
     @apply text-primary-600 underline underline-offset-4 hover:text-primary-700;
   }
   .prose-fa blockquote {
     @apply my-6 border-s-4 border-primary-300 bg-primary-50 px-5 py-3 text-ink-muted;
+  }
+  .prose-fa blockquote p {
+    @apply mb-0;
+  }
+  /* English references: LTR, sans, slightly smaller. */
+  .prose-fa ul[dir="ltr"] {
+    @apply font-sans;
+    font-size: 0.9375rem;
+    line-height: 1.75;
+    letter-spacing: 0;
+    color: var(--color-ink-muted);
+  }
+  .prose-fa .citations {
+    @apply space-y-4;
   }
 }
 

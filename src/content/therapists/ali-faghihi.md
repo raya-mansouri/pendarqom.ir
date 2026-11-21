@@ -56,6 +56,8 @@ placeholder: false
 
 ## انتشارات
 
-1. Faghihi A, Zanjani Z, Omidi A, Fakharian E. A comparison of cognitive behavioral therapy and acceptance and commitment therapy received by patients with major depressive disorder following traumatic brain injury for emotional status and quality of life of their caregivers. Asian J Soc Health Behav. 2022 Jan.
-2. Faghihi A, Goli F, Talighi E, Omidi A. Report of the Psychosomatic Disorders Research, Treatment, and Educational Center at Kashan University of Medical Sciences, Iran since 2012. Int J Body Mind Cult. 2019 Oct;6(3).
-3. Afshari B, Khezrian K, Faghihi A. Examination and comparison of cognitive and executive functions in patients with schizophrenia and bipolar disorders. J Isfahan Med Sch. 2019.
+<ul dir="ltr" lang="en" class="citations">
+  <li>Faghihi A, Zanjani Z, Omidi A, Fakharian E. A comparison of cognitive behavioral therapy and acceptance and commitment therapy received by patients with major depressive disorder following traumatic brain injury for emotional status and quality of life of their caregivers. Asian J Soc Health Behav. 2022 Jan.</li>
+  <li>Faghihi A, Goli F, Talighi E, Omidi A. Report of the Psychosomatic Disorders Research, Treatment, and Educational Center at Kashan University of Medical Sciences, Iran since 2012. Int J Body Mind Cult. 2019 Oct;6(3).</li>
+  <li>Afshari B, Khezrian K, Faghihi A. Examination and comparison of cognitive and executive functions in patients with schizophrenia and bipolar disorders. J Isfahan Med Sch. 2019.</li>
+</ul>

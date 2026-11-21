@@ -54,7 +54,8 @@ const photo = therapistPhotos[id];
       {specialties.slice(0, 3).map((s) => (
         <span class="badge bg-primary-50 text-primary-700">{s}</span>
       ))}
-      {online && <span class="badge bg-primary-100 text-primary-800">آنلاین</span>}
+      <span class="badge bg-sky-50 text-sky-700">حضوری</span>
+      {online && <span class="badge bg-emerald-50 text-emerald-700">آنلاین</span>}
     </div>
     <p class="mt-auto flex justify-end border-t border-primary-100 pt-3 text-sm font-semibold text-primary-700">
       <span class="inline-flex items-center gap-1.5 motion-safe:group-hover:animate-[card-nudge_0.55s_ease-in-out] motion-safe:group-focus-visible:animate-[card-nudge_0.55s_ease-in-out]">

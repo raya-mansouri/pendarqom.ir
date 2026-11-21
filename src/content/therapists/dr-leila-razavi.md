@@ -8,6 +8,7 @@ specialties: ["زوج‌درمانی", "خانواده‌درمانی", "روا�
 approaches: ["ACT", "CBT", "درمان مبتنی بر شفقت (CFT)", "DBT"]
 education: ["دکتری روانشناسی بالینی — دانشگاه گرجستان (Millennium Institute of Training and Development)", "کاندیدای تخصصی دکتری روانشناسی سلامت"]
 languages: ["فارسی"]
+online: true
 order: 1
 featured: false
 placeholder: false

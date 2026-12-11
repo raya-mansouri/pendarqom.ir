@@ -143,10 +143,12 @@ const times = ["اولین نوبت آزاد", "صبح (۱۰ تا ۱۳)", "بع�
     const phoneField = form.querySelector<HTMLInputElement>("input[name=phone]");
 
     const params = new URLSearchParams(window.location.search);
+    const hashParams = new URLSearchParams(window.location.hash.slice(1));
     const therapist = form.querySelector<HTMLSelectElement>("select[name=therapist]");
-    const preselected = params.get("therapist");
+    const preselected = params.get("therapist") ?? hashParams.get("therapist");
     if (therapist && preselected && [...therapist.options].some((o) => o.value === preselected)) {
       therapist.value = preselected;
+      form.closest("#booking")?.scrollIntoView({ block: "start" });
     }
 
     const clearError = () => {
